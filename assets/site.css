@@ -3824,7 +3824,8 @@ button.abstract-btn.is-open::before {
   margin-top: 1rem !important;
 }
 
-.service-entry h2 {
+.service-entry h2,
+.service-entry h3 {
   color: var(--accent-dark);
   font-size: var(--item-title-size);
   font-weight: 650;
@@ -3950,8 +3951,16 @@ button.abstract-btn.is-open::before {
   line-height: var(--subpage-copy-line-height);
 }
 
-.service-open-science {
+/* Service categories below the main list (Event Organization, Open Science). */
+.service-category {
   width: calc(100% - 44px);
+}
+
+/* Consecutive categories keep the gap above the first one (the content
+   section's bottom padding plus the heading's 0.2rem top margin, which
+   collapses into this margin) instead of the larger generic section gap. */
+.service-category + .service-category {
+  margin-top: calc(66px + 0.2rem);
 }
 
 /* The iBO logo sits beside its paragraph and moves below it on phones. */
@@ -4403,8 +4412,12 @@ button.abstract-btn.is-open::before {
     width: calc(100% - 30px);
   }
 
-  .service-open-science {
+  .service-category {
     width: calc(100% - 30px);
+  }
+
+  .service-category + .service-category {
+    margin-top: calc(48px + 0.2rem);
   }
 
   .open-science-tools {
@@ -4568,7 +4581,8 @@ button.abstract-btn.is-open::before {
   }
 
   .course-copy h3,
-  .service-entry h2 {
+  .service-entry h2,
+  .service-entry h3 {
     font-size: var(--item-title-size);
     line-height: 1.25;
   }
