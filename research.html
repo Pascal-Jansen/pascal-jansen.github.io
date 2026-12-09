@@ -11,7 +11,7 @@
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=20261209">
     <script>document.documentElement.classList.add("lqip-enabled");for (const type of ["pageswap", "pagereveal"]) addEventListener(type, (event) => event.viewTransition?.ready.catch(() => {}));</script>
     <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/site.css?v=20261209">
+    <link rel="stylesheet" href="assets/site.css?v=20261209b">
     <script type="speculationrules">
       {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
@@ -45,11 +45,11 @@
         <p><strong>I work toward</strong> <strong class="accent-text">calibrated human&#8209;AI interaction.</strong></p>
 
         <blockquote class="vision-definition">
-          <p>Advances in AI are bringing automated vehicles and service robots into everyday life. As these systems act among people and can cause physical harm, it is essential that <strong>human experience</strong> is appropriate to their actual capabilities. The diversity of people and the pace of updates render a single, fixed interface design unsuitable. Interfaces already adapt to each person and change with every update, and generative AI will soon build them at the moment of use, so they reach people without any test of their effect on human experience. My research uses human-in-the-loop optimization, physiological sensing, and extended reality to calibrate such interfaces for each person, so that society can realize the benefits of embodied AI safely.</p>
+          <p>Embodied AI, such as automated vehicles and service robots, is entering everyday life. As these systems act among people and can cause physical harm, it is essential that <strong>human experience</strong> is appropriate to their actual capabilities. The diversity of people and the pace of software updates render a single, fixed interface design unsuitable. Generative AI can now produce an interface for each person at runtime, so no designer can review what people finally perceive, and nothing guarantees that it reflects the AI&rsquo;s actual capabilities. My research uses human-in-the-loop optimization, physiological sensing, and extended reality to develop interfaces that calibrate each person&rsquo;s interaction with embodied AI, so that society can realize its benefits safely.</p>
 
-          <p>Human experience has an appropriate range for each person, AI, and situation. Outside this range, people may trust the AI more or less than its actual capabilities justify, and the AI may not behave as people want (e.g., a driving style that feels unsafe or a delivery robot that blocks a person on the sidewalk).</p>
+          <p>Human experience has an appropriate range for each person, AI, and situation. The interaction can fall outside this range, as people may trust the AI more or less than its actual capabilities justify, and the AI may not behave as people want (e.g., a driving style that feels unsafe or a delivery robot that blocks a person on the sidewalk).</p>
 
-          <p>Interfaces can <strong>calibrate</strong> this interaction by <strong>mediating</strong> information, that is, <span class="mediate-add">adding</span>, <span class="mediate-remove">removing</span>, or <span class="mediate-modify">modifying</span> it.</p>
+          <p>Interfaces can <strong>calibrate</strong> this interaction by <strong>mediating</strong> information, that is, <span class="mediate-add">adding</span>, <span class="mediate-remove">removing</span>, or <span class="mediate-modify">modifying</span> it, so that human experience is appropriate to the AI&rsquo;s actual capabilities and the AI&rsquo;s behavior is appropriate to human experience.</p>
         </blockquote>
 
         <figure class="vision-banner-block media-lqip" style="--lqip: url('../assets/vision-banner-lqip.webp')" aria-label="Mediated views of a service robot in a public space">
@@ -68,9 +68,18 @@
         </figure>
       </article>
 
+      <article class="vision-copy agenda-challenges" aria-label="Four goals">
+        <p><strong>To calibrate this interaction through interfaces that are generated at runtime, I pursue four goals:</strong></p>
+        <ol>
+          <li><strong>Define calibration.</strong> Derive the appropriate range of human experience from the AI&rsquo;s actual capabilities, as preferences alone cannot determine what a good interface is.</li>
+          <li><strong>Adapt to implicit needs.</strong> Keep human experience within this range during use, based on ratings, physiological signals, and behavior, as people can rarely articulate their needs in advance.</li>
+          <li><strong>Verify the generator.</strong> Establish test procedures that verify, before deployment, whether a generator produces interfaces that reflect the AI&rsquo;s actual capabilities, across people with diverse preferences, needs, and abilities.</li>
+          <li><strong>Preserve predictability.</strong> Identify the interface elements that have to remain consistent, so that interfaces remain learnable and predictable.</li>
+        </ol>
+      </article>
+
       <article class="vision-copy" aria-label="Bridge to the two principles">
-        <p>In a simulated fire emergency, all 26 participants followed a guide robot that half of them had just seen perform poorly (<a href="https://doi.org/10.1109/HRI.2016.7451740" target="_blank" rel="noopener">Robinette et al., 2016</a>). A generator that maximizes ratings can amplify such overtrust, as it can show people what makes them comfortable, whatever the AI&rsquo;s actual capabilities.</p>
-        <p><strong>Generated interfaces must therefore be calibrated, following two principles:</strong></p>
+        <p><strong>To keep human experience within its appropriate range, an interface should follow two principles:</strong></p>
       </article>
 
       <section class="principles-block" aria-label="The two principles">
@@ -118,7 +127,7 @@
             </button>
           </div>
           </div>
-          <p>Human experience is the vital condition, and the AI and the situation are the changing environment. When experience leaves its appropriate range, the interface mediates information until it returns.</p>
+          <p>Human experience is the vital condition, and the AI and the situation are the changing environment. When experience leaves its appropriate range, the interface mediates information until experience returns to this range.</p>
         </article>
         <article class="principle-card">
           <p class="principle-title">Hormetic doses</p>
@@ -169,13 +178,13 @@
             </button>
           </div>
           </div>
-          <p>The AI&rsquo;s limits are the stressor, and the interface controls the dose. Revealing one limit at a time can move experience toward the AI&rsquo;s actual capabilities.</p>
+          <p>The AI&rsquo;s limits are the stressor, and the interface controls the dose. Revealing one limit at a time can move human experience toward its appropriate range.</p>
         </article>
 
       </section>
 
       <article class="vision-copy" aria-label="Bridge to the interaction loop">
-        <p><strong>Both principles change today&rsquo;s loop between the human, the interface, and the AI:</strong></p>
+        <p><strong>To implement both principles, the interaction loop between the human, the interface, and the AI has to change:</strong></p>
       </article>
 
       <section class="vision-copy loop-section" aria-label="The interaction loop">
@@ -650,19 +659,9 @@
         </script>
       </section>
 
-      <article class="vision-copy agenda-challenges" aria-label="Four challenges">
-        <p><strong>Calibrating generated interfaces raises four challenges:</strong></p>
-        <ol>
-          <li><strong>Measure calibration.</strong> Derive the appropriate range of human experience from the AI&rsquo;s measured capabilities.</li>
-          <li><strong>Generate toward a target.</strong> Hold human experience inside this range during use.</li>
-          <li><strong>Certify the generator.</strong> Bound the calibration error across people with diverse preferences, needs, and abilities.</li>
-          <li><strong>Keep a shared language.</strong> Determine which elements stay identical across all generated interfaces.</li>
-        </ol>
-      </article>
-
       <section class="section-block research-map-block" aria-label="Research areas">
         <div class="vision-copy research-map-head">
-          <p><strong>I develop this vision through empirical and technical research across three areas:</strong></p>
+          <p><strong>To reach the four goals, I conduct empirical and technical research across three areas:</strong></p>
         </div>
         <div class="agenda-feature-layout">
           <div class="agenda-visual-column">
@@ -750,7 +749,7 @@
         <h2>Featured Work</h2>
         <div class="featured-vision-list">
           <article class="featured-vision-card">
-            <p class="principle-label"><strong>Toward homeostatic adaptation</strong> Each person rates visualizations of an automated vehicle, and an optimizer proposes the next design. Trust, acceptance, and perceived safety improved without increasing mental workload, and eight peer-reviewed papers build on my open-source toolkit <a href="https://github.com/Pascal-Jansen/Interactive-Bayesian-Optimization" target="_blank" rel="noopener">iBO</a>.</p>
+            <p class="principle-label"><strong>Toward homeostatic adaptation</strong> Participants rated visualizations of what an automated vehicle detects, predicts, and plans, and an optimizer used their ratings to propose the next design. Trust, acceptance, and perceived safety improved without increasing mental workload. Eight peer-reviewed papers build on my open-source toolkit <a href="https://github.com/Pascal-Jansen/Interactive-Bayesian-Optimization" target="_blank" rel="noopener">iBO</a>.</p>
             <video class="media-lqip" style="--lqip: url('../assets/opticarvis-thumbnail-169.png')" controls playsinline preload="none" poster="./assets/opticarvis-thumbnail-169.png" width="1920" height="1080" data-start="10" aria-label="OptiCarVis: Improving Automated Vehicle Functionality Visualizations Using Bayesian Optimization to Enhance User Experience">
               <source src="./data/videos/opticar-video-figure.mp4" type="video/mp4">
             </video>
@@ -760,7 +759,7 @@
             </div>
           </article>
           <article class="featured-vision-card">
-            <p class="principle-label"><strong>Toward hormetic doses</strong> Each visualization reveals one limit of an automated vehicle at the moment it matters. Over three days, the trust and perceived safety of 50 participants increased although they saw more and more AI errors.</p>
+            <p class="principle-label"><strong>Toward hormetic doses</strong> Each visualization revealed one limit of an automated vehicle at the moment it mattered. Over three days, the trust and perceived safety of 50 participants increased, although the number of AI errors they had seen kept growing.</p>
             <video class="media-lqip" style="--lqip: url('../assets/long-vis-thumbnail-169.png')" controls playsinline preload="none" poster="./assets/long-vis-thumbnail-169.png" width="1280" height="720" data-start="15" aria-label="Longitudinal Effects of Visualizing Uncertainty of Situation Detection and Prediction of Automated Vehicles on User Perceptions">
               <source src="./data/videos/long-vis-video.mp4" type="video/mp4">
             </video>
@@ -770,7 +769,7 @@
             </div>
           </article>
           <article class="featured-vision-card">
-            <p class="principle-label"><strong>Toward the interface as mediator</strong> MIRAGE adds, removes, and modifies objects in the view through the windshield, in real time in real vehicles, built on computer vision and generative AI. The same pipeline could mediate what people perceive of robots.</p>
+            <p class="principle-label"><strong>Toward the interface as mediator</strong> MIRAGE builds on computer vision and generative AI to add, remove, and modify objects in the view through the windshield, in real time in real vehicles. The same pipeline could mediate what people perceive of robots.</p>
             <video class="media-lqip" style="--lqip: url('../assets/mirage-thumbnail-169.png')" controls playsinline preload="none" poster="./assets/mirage-thumbnail-169.png" width="1920" height="1080" data-start="5" aria-label="MIRAGE: Enabling Real-Time Automotive Mediated Reality">
               <source src="./data/videos/mirage.mp4" type="video/mp4">
             </video>

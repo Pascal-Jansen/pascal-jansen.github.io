@@ -566,12 +566,44 @@ li + li {
   white-space: nowrap;
 }
 
-.home-cover .cover-inner {
-  min-height: 100%;
+/* The intro copy falls into three groups: who I am (greeting and position),
+   my research (two sentences), and my links. Lines within a group sit close;
+   one gap, --intro-group-gap, sits above the research and above the link row,
+   so the groups read evenly. The gap shrinks with the window height, as the
+   type and leading do, so the copy keeps its height. */
+.home-cover .cover-copy {
+  --intro-group-gap: 1.9rem;
 }
 
-.cover-copy .intro-hi {
-  margin-bottom: 0.82rem;
+.home-cover .cover-copy .intro-hi,
+.home-cover .cover-copy .intro-agenda {
+  margin-bottom: 0.15rem;
+}
+
+.home-cover .cover-copy .intro-agenda {
+  margin-top: var(--intro-group-gap);
+}
+
+@media (max-width: 560px) {
+  .home-cover .cover-copy {
+    --intro-group-gap: 0.85rem;
+  }
+}
+
+@media (min-width: 561px) and (max-height: 900px) {
+  .home-cover .cover-copy {
+    --intro-group-gap: 0.97rem;
+  }
+}
+
+@media (min-width: 561px) and (max-height: 780px) {
+  .home-cover .cover-copy {
+    --intro-group-gap: 0.69rem;
+  }
+}
+
+.home-cover .cover-inner {
+  min-height: 100%;
 }
 
 .hero-icon-links {
@@ -582,7 +614,7 @@ li + li {
 }
 
 .home-cover .hero-icon-links {
-  margin-top: 0.62rem;
+  margin-top: var(--intro-group-gap);
 }
 
 .hero-icon-links a {
@@ -1157,11 +1189,14 @@ li + li {
   grid-template-rows: auto minmax(var(--research-gap-m), auto);
 }
 
-.loop-section + .agenda-challenges {
+/* The research areas follow the loop, so the row under the diagram is their
+   whole gap: neither the section nor its opening sentence adds a margin. */
+.loop-section + .section-block.research-map-block,
+.loop-section + .research-map-block .research-map-head > p:first-child {
   margin-top: 0;
 }
 
-/* Four challenges: a numbered list at the size of the research copy. The
+/* Four goals: a numbered list at the size of the research copy. The
    numbers start at the text column's edge; wrapped lines align with the text. */
 .agenda-challenges > p {
   margin-top: 0;
@@ -4214,16 +4249,6 @@ button.abstract-btn.is-open::before {
     line-height: 1.36;
     margin-bottom: 0.55rem;
   }
-
-  /* Only the standalone spacer between the affiliation and the agenda line;
-     the <br> inside the agenda paragraph is a real line break and must stay. */
-  .home-cover .cover-copy > br {
-    display: none;
-  }
-
-  .hero-icon-links {
-    margin-top: 0.7rem;
-  }
 }
 
 /* Second, tighter step for short windows. The hero band is a fixed share of
@@ -4239,10 +4264,6 @@ button.abstract-btn.is-open::before {
   .home-cover .cover-copy p {
     line-height: 1.26;
     margin-bottom: 0.36rem;
-  }
-
-  .hero-icon-links {
-    margin-top: 0.45rem;
   }
 }
 
@@ -4537,15 +4558,8 @@ button.abstract-btn.is-open::before {
     margin-bottom: 0.5rem;
   }
 
-  /* Only the standalone spacer between the affiliation and the agenda line;
-     the <br> inside the agenda paragraph is a real line break and must stay. */
-  .home-cover .cover-copy > br {
-    display: none;
-  }
-
   .home-cover .hero-icon-links {
     gap: 0.45rem;
-    margin-top: 0.45rem;
   }
 
   .home-cover .hero-icon-links a {
