@@ -4446,6 +4446,17 @@ button.abstract-btn.is-open::before {
   }
 }
 
+@media (min-width: 1200px) {
+  /* A wider text column, so the intro sentences keep to two lines and the
+     page still fits short laptop windows (1280x800, 1366x768) without a
+     scroll. The column grows to the left only; its right edge stays where it
+     was. Below 1200px the extra width would not save a line and would bring
+     the text too close to the portrait, which sits above it. */
+  .landing-page .home-cover .cover-inner {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+}
+
 @media (max-width: 560px) {
   :root {
     --page-title-size: clamp(1.8rem, 8vw, 2.25rem);
