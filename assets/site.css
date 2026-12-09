@@ -317,7 +317,7 @@ li + li {
      was only fetched after the stylesheet parsed, so on a cross-document view
      transition the new header could be snapshotted before it arrived and the
      avatar popped in a frame late. As a data URI it lands with the CSS. */
-  background-image: url("data:image/webp;base64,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");
+  background-image: url("data:image/webp;base64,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");
   background-size: cover;
   background-position: center;
 }
@@ -1110,15 +1110,23 @@ li + li {
 
 /* Research page: section rhythm, headings, media, and the interaction loop */
 
-.vision-lede .vision-definition {
-  margin-bottom: 0;
+/* Three spacing steps for the research page, at every width. Every vertical
+   gap between blocks uses one of them. */
+:root {
+  --research-gap-s: 1.5rem;   /* a sentence to the figure or list it introduces */
+  --research-gap-m: 4.5rem;   /* between sections */
+  --research-gap-l: 6.5rem;   /* before Featured Work and before the footer */
+  --research-section-gap: var(--research-gap-m);
+  --research-heading-gap: var(--research-gap-l);
 }
 
-/* One gap between all sections of the research page. The two headed sections,
-   Featured Work and Funding, get a larger gap on wide screens. */
-:root {
-  --research-section-gap: 4.5rem;
-  --research-heading-gap: 100px;
+.vision-lede > p:first-child {
+  margin-top: var(--research-gap-s);
+}
+
+.vision-lede .vision-definition {
+  margin-top: var(--research-gap-s);
+  margin-bottom: 0;
 }
 
 .vision-copy + .vision-copy,
@@ -1126,20 +1134,57 @@ li + li {
   margin-top: var(--research-section-gap);
 }
 
-/* The cards' last paragraph keeps its 1.05rem bottom margin inside the grid,
-   so the gap to the transition sentence after them subtracts it. */
+/* The cards' closing paragraph ends the block, so it keeps no bottom margin
+   and the gap after the principles is a plain M step. */
+.principle-card > p:last-child {
+  margin-bottom: 0;
+}
+
 .principles-block + .vision-copy {
-  margin-top: calc(var(--research-section-gap) - 1.05rem);
+  margin-top: var(--research-section-gap);
 }
 
-/* The loop follows its transition sentence as closely as the principles
-   follow theirs (.principles-block's 1.4rem top margin). */
 .vision-copy + .loop-section {
-  margin-top: 1.4rem;
+  margin-top: var(--research-gap-s);
 }
 
-.featured-vision-work + .vision-copy {
-  margin-top: var(--research-heading-gap);
+/* The caption keeps the height of its longest text (reserved by the loop
+   script), so switching states never moves the content below. It sits in the
+   gap under the diagram: that row is at least one M step tall, so the next
+   block starts one M step below the diagram whenever the caption fits. */
+.loop-figure {
+  display: grid;
+  grid-template-rows: auto minmax(var(--research-gap-m), auto);
+}
+
+.loop-section + .agenda-challenges {
+  margin-top: 0;
+}
+
+/* Four challenges: a numbered list at the size of the research copy. The
+   numbers start at the text column's edge; wrapped lines align with the text. */
+.agenda-challenges > p {
+  margin-top: 0;
+}
+
+.agenda-challenges ol {
+  margin: var(--research-gap-s) 0 0;
+  padding-left: 1.1em;
+}
+
+.agenda-challenges li {
+  color: #30363a;
+  font-size: var(--subpage-copy-size);
+  line-height: var(--subpage-copy-line-height);
+}
+
+.agenda-challenges li + li {
+  margin-top: 0.5rem;
+}
+
+/* The last featured card sits one L step above the footer. */
+.research-vision-page .page-scroll main {
+  padding-bottom: var(--research-gap-l);
 }
 
 .vision-copy > h2 {
@@ -1185,7 +1230,7 @@ li + li {
 }
 
 .research-map-head {
-  margin-bottom: 1.6rem;
+  margin-bottom: var(--research-gap-s);
 }
 
 .research-map-head + .agenda-feature-layout .agenda-venn-wrapper {
@@ -1509,11 +1554,6 @@ li + li {
 }
 
 @media (max-width: 700px) {
-  :root {
-    --research-section-gap: 3rem;
-    --research-heading-gap: 3rem;
-  }
-
   .loop-controls {
     gap: 0.4rem;
   }
@@ -1548,7 +1588,7 @@ li + li {
   row-gap: 0;
   width: min(100% - 44px, 860px);
   max-width: 860px;
-  margin: 1.4rem auto 0;
+  margin: var(--research-gap-s) auto 0;
 }
 
 .principle-card {
@@ -1937,8 +1977,8 @@ body.loop-engaged .principle-anim * {
 
   .principles-block {
     grid-template-columns: 1fr;
-    gap: 1.35rem;
-    margin: 1.4rem auto 0;
+    gap: var(--research-gap-m);
+    margin: var(--research-gap-s) auto 0;
   }
 
   /* The graphic now sits inline between the citation and the body, so the card
@@ -1946,7 +1986,7 @@ body.loop-engaged .principle-anim * {
      paragraph to grid-row 2, which overlapped them once the card grew to three. */
   .principles-block {
     grid-template-rows: none;
-    row-gap: 1.35rem;
+    row-gap: var(--research-gap-m);
   }
 
   .principle-card {
@@ -2062,16 +2102,13 @@ body.loop-engaged .principle-anim * {
   margin-top: 0.8rem;
 }
 
+/* The page's one divider sits in the middle of the L step before the heading. */
 .featured-vision-work {
   width: min(100% - 44px, 860px);
   max-width: 860px;
-  margin: var(--research-heading-gap) auto 0;
-}
-
-.research-funding p {
-  /* Section body text uses one size on this page: the support size of Featured Work. */
-  font-size: var(--support-copy-size);
-  line-height: var(--support-copy-line-height);
+  margin: calc(var(--research-heading-gap) / 2) auto 0;
+  padding-top: calc(var(--research-heading-gap) / 2);
+  border-top: 1px solid var(--line);
 }
 
 .featured-vision-work > h2 {
@@ -2085,8 +2122,8 @@ body.loop-engaged .principle-anim * {
 .featured-vision-list {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 2rem;
-  margin-top: 1.25rem;
+  gap: var(--research-gap-m);
+  margin-top: var(--research-gap-s);
 }
 
 .featured-vision-card {
@@ -2094,10 +2131,6 @@ body.loop-engaged .principle-anim * {
   padding: 0;
   background: transparent;
   border: 0;
-}
-
-.featured-vision-card + .featured-vision-card {
-  padding-top: 2rem;
 }
 
 .featured-vision-card video {
@@ -2135,7 +2168,7 @@ body.loop-engaged .principle-anim * {
 }
 
 .principle-label {
-  margin-bottom: 2.05rem;
+  margin-bottom: var(--research-gap-s);
   color: #30363a;
   font-size: var(--support-copy-size);
   line-height: var(--support-copy-line-height);
@@ -2684,8 +2717,9 @@ button.abstract-btn.is-open::before {
 }
 
 
-/* Text version of the research Venn. It replaces the diagram below 360 px,
-   where the Venn labels render under 6 px. Wider phones keep the Venn and rely on pinch zoom. */
+/* Text version of the research Venn. Up to 700 px wide the diagram's labels
+   render under 12 px, so the list follows the diagram; below 360 px, where
+   they render under 6 px, it replaces the diagram. */
 .venn-text {
   display: none;
 }
@@ -2734,17 +2768,24 @@ button.abstract-btn.is-open::before {
   line-height: var(--meta-copy-line-height);
 }
 
+@media (max-width: 700px) {
+  .venn-text {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: var(--research-gap-s);
+    color: #30363a;
+    font-size: var(--support-copy-size);
+    line-height: var(--support-copy-line-height);
+  }
+}
+
 @media (max-width: 359px) {
   .venn-svg-map.has-venn-text {
     display: none;
   }
 
   .venn-text {
-    display: grid;
-    gap: 1.25rem;
-    color: #30363a;
-    font-size: var(--support-copy-size);
-    line-height: var(--support-copy-line-height);
+    margin-top: 0;
   }
 }
 
@@ -4371,6 +4412,19 @@ button.abstract-btn.is-open::before {
   }
 }
 
+@media (min-width: 901px) {
+  /* Where the banner is narrow for its height (windows just above 900px, tall
+     portrait screens), the centred crop cut into the face. Keep the centred
+     crop, but never let the side of the head come closer than 24px to the
+     left edge: the second term pins that point, 25.52% across the photo, at
+     24px. max() changes smoothly, so the photo never jumps while resizing.
+     Background and cutout share the value and stay aligned. */
+  .home-cover .hero-bg,
+  .home-cover .hero-fg {
+    object-position: max(50%, 25.52% + 24px - 25.52vw) center;
+  }
+}
+
 @media (max-width: 560px) {
   :root {
     --page-title-size: clamp(1.8rem, 8vw, 2.25rem);
@@ -4839,7 +4893,7 @@ button.abstract-btn.is-open::before {
 
 .vision-banner-block {
   width: 100%;
-  margin: 28px 0 28px;
+  margin: var(--research-gap-s) 0 0;
 }
 
 .vision-banner {
@@ -4915,11 +4969,6 @@ button.abstract-btn.is-open::before {
 .old-publications .publication-links a:hover,
 .old-publications .publication-links a:focus {
   color: var(--old-text);
-}
-
-/* Research page: funding. */
-.vision-copy.research-funding {
-  margin-bottom: 1rem;
 }
 
 /* Teaching page: invited talks and guest lectures. */

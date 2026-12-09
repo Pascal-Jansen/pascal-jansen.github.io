@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Research | Pascal Jansen</title>
     <meta name="description" content="Research agenda of Pascal Jansen. Calibrated human-AI interaction, in which AI behavior is appropriate to human experience and vice versa. Interfaces that mediate what people perceive of embodied AI, such as automated vehicles and service robots.">
-    <link rel="icon" href="images/favicon.ico?v=20260828" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=20260828">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png?v=20260828">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=20260828">
+    <link rel="icon" href="images/favicon.ico?v=20261209" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=20261209">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png?v=20261209">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=20261209">
     <script>document.documentElement.classList.add("lqip-enabled");for (const type of ["pageswap", "pagereveal"]) addEventListener(type, (event) => event.viewTransition?.ready.catch(() => {}));</script>
     <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/site.css?v=20261207">
+    <link rel="stylesheet" href="assets/site.css?v=20261209">
     <script type="speculationrules">
       {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
@@ -42,14 +42,14 @@
       </section>
 
       <article class="vision-copy vision-lede">
-        <p><strong>I work toward</strong> <strong class="accent-text">calibrated human-AI interaction.</strong></p>
+        <p><strong>I work toward</strong> <strong class="accent-text">calibrated human&#8209;AI interaction.</strong></p>
 
         <blockquote class="vision-definition">
-          <p>Embodied AI is entering everyday life and is expected to bring many benefits to society, such as safer roads through automated vehicles and relief from tedious work through service robots. However, the effectiveness, acceptance, and safe use of embodied AI depend on <strong>human experience</strong>.</p>
+          <p>Advances in AI are bringing automated vehicles and service robots into everyday life. As these systems act among people and can cause physical harm, it is essential that <strong>human experience</strong> is appropriate to their actual capabilities. The diversity of people and the pace of updates render a single, fixed interface design unsuitable. Interfaces already adapt to each person and change with every update, and generative AI will soon build them at the moment of use, so they reach people without any test of their effect on human experience. My research uses human-in-the-loop optimization, physiological sensing, and extended reality to calibrate such interfaces for each person, so that society can realize the benefits of embodied AI safely.</p>
 
-          <p>Human experience has an appropriate range for each person, AI, and situation. However, the interaction can fall outside this range. People may trust the AI more or less than the AI&rsquo;s capabilities justify, and the AI may not behave as people want (e.g., a driving style that feels unsafe or a robot that constantly asks people for help).</p>
+          <p>Human experience has an appropriate range for each person, AI, and situation. Outside this range, people may trust the AI more or less than its actual capabilities justify, and the AI may not behave as people want (e.g., a driving style that feels unsafe or a delivery robot that blocks a person on the sidewalk).</p>
 
-          <p>Interfaces can <strong>calibrate</strong> this interaction by <strong>mediating</strong> information, that is, <span class="mediate-add">adding</span>, <span class="mediate-remove">removing</span>, or <span class="mediate-modify">modifying</span> it. As people differ, a single design cannot calibrate the interaction for everyone. Both sides also change over time. People learn how the AI behaves, and updates change the AI&rsquo;s capabilities. Therefore, the interface has to adapt with them.</p>
+          <p>Interfaces can <strong>calibrate</strong> this interaction by <strong>mediating</strong> information, that is, <span class="mediate-add">adding</span>, <span class="mediate-remove">removing</span>, or <span class="mediate-modify">modifying</span> it.</p>
         </blockquote>
 
         <figure class="vision-banner-block media-lqip" style="--lqip: url('../assets/vision-banner-lqip.webp')" aria-label="Mediated views of a service robot in a public space">
@@ -69,7 +69,8 @@
       </article>
 
       <article class="vision-copy" aria-label="Bridge to the two principles">
-        <p><strong>To calibrate despite these obstacles, user interfaces should follow two principles:</strong></p>
+        <p>In a simulated fire emergency, all 26 participants followed a guide robot that half of them had just seen perform poorly (<a href="https://doi.org/10.1109/HRI.2016.7451740" target="_blank" rel="noopener">Robinette et al., 2016</a>). A generator that maximizes ratings can amplify such overtrust, as it can show people what makes them comfortable, whatever the AI&rsquo;s actual capabilities.</p>
+        <p><strong>Generated interfaces must therefore be calibrated, following two principles:</strong></p>
       </article>
 
       <section class="principles-block" aria-label="The two principles">
@@ -117,7 +118,7 @@
             </button>
           </div>
           </div>
-          <p>Human experience is the vital condition, and the AI and the situation are the changing environment. Ratings, physiological signals, and behavior can indicate when experience leaves its appropriate range. The interface can then mediate information until experience returns.</p>
+          <p>Human experience is the vital condition, and the AI and the situation are the changing environment. When experience leaves its appropriate range, the interface mediates information until it returns.</p>
         </article>
         <article class="principle-card">
           <p class="principle-title">Hormetic doses</p>
@@ -168,7 +169,7 @@
             </button>
           </div>
           </div>
-          <p>The AI&rsquo;s limits are the stressor, and the interface controls the dose. Revealing one limit at a time can move experience toward the AI&rsquo;s actual capabilities, for example from overtrust to calibrated trust. Revealing all limits at once could cause harm.</p>
+          <p>The AI&rsquo;s limits are the stressor, and the interface controls the dose. Revealing one limit at a time can move experience toward the AI&rsquo;s actual capabilities.</p>
         </article>
 
       </section>
@@ -649,6 +650,16 @@
         </script>
       </section>
 
+      <article class="vision-copy agenda-challenges" aria-label="Four challenges">
+        <p><strong>Calibrating generated interfaces raises four challenges:</strong></p>
+        <ol>
+          <li><strong>Measure calibration.</strong> Derive the appropriate range of human experience from the AI&rsquo;s measured capabilities.</li>
+          <li><strong>Generate toward a target.</strong> Hold human experience inside this range during use.</li>
+          <li><strong>Certify the generator.</strong> Bound the calibration error across people with diverse preferences, needs, and abilities.</li>
+          <li><strong>Keep a shared language.</strong> Determine which elements stay identical across all generated interfaces.</li>
+        </ol>
+      </article>
+
       <section class="section-block research-map-block" aria-label="Research areas">
         <div class="vision-copy research-map-head">
           <p><strong>I develop this vision through empirical and technical research across three areas:</strong></p>
@@ -739,42 +750,36 @@
         <h2>Featured Work</h2>
         <div class="featured-vision-list">
           <article class="featured-vision-card">
-            <p class="principle-label"><strong>Toward homeostatic adaptation</strong> OptiCarVis optimizes, with humans in the loop, visualizations of what an automated vehicle detects, predicts, and plans. Participants rated each design, and an optimizer used their ratings to propose the next one. The optimized designs improved trust, acceptance, and perceived safety without increasing mental workload.</p>
+            <p class="principle-label"><strong>Toward homeostatic adaptation</strong> Each person rates visualizations of an automated vehicle, and an optimizer proposes the next design. Trust, acceptance, and perceived safety improved without increasing mental workload, and eight peer-reviewed papers build on my open-source toolkit <a href="https://github.com/Pascal-Jansen/Interactive-Bayesian-Optimization" target="_blank" rel="noopener">iBO</a>.</p>
             <video class="media-lqip" style="--lqip: url('../assets/opticarvis-thumbnail-169.png')" controls playsinline preload="none" poster="./assets/opticarvis-thumbnail-169.png" width="1920" height="1080" data-start="10" aria-label="OptiCarVis: Improving Automated Vehicle Functionality Visualizations Using Bayesian Optimization to Enhance User Experience">
               <source src="./data/videos/opticar-video-figure.mp4" type="video/mp4">
             </video>
             <div class="featured-vision-meta">
               <h3><a href="/publications#opticarvis">OptiCarVis: Improving Automated Vehicle Functionality Visualizations Using Bayesian Optimization to Enhance User Experience</a></h3>
-              <p>Pascal Jansen, Mark Colley, Svenja Krauß, Daniel Hirschle, and Enrico Rukzio. 2025. In Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI &rsquo;25). Association for Computing Machinery. <a href="https://doi.org/10.1145/3706598.3713514" target="_blank" rel="noopener">https://doi.org/10.1145/3706598.3713514</a> <strong>Honorable Mention Award.</strong></p>
+              <p>CHI &rsquo;25&nbsp;&middot; Honorable Mention Award&nbsp;&middot; <a href="https://doi.org/10.1145/3706598.3713514" target="_blank" rel="noopener">Paper</a></p>
             </div>
           </article>
           <article class="featured-vision-card">
-            <p class="principle-label"><strong>Toward hormetic doses</strong> This study&rsquo;s visualizations show an automated vehicle&rsquo;s uncertain detections and predictions in situ. Each reveals one limit of the AI at the moment it matters, which keeps the dose small. The 50 participants saw the visualizations twice a day for three days. Their trust and perceived safety increased over this period, even though the number of AI errors they had seen kept growing.</p>
+            <p class="principle-label"><strong>Toward hormetic doses</strong> Each visualization reveals one limit of an automated vehicle at the moment it matters. Over three days, the trust and perceived safety of 50 participants increased although they saw more and more AI errors.</p>
             <video class="media-lqip" style="--lqip: url('../assets/long-vis-thumbnail-169.png')" controls playsinline preload="none" poster="./assets/long-vis-thumbnail-169.png" width="1280" height="720" data-start="15" aria-label="Longitudinal Effects of Visualizing Uncertainty of Situation Detection and Prediction of Automated Vehicles on User Perceptions">
               <source src="./data/videos/long-vis-video.mp4" type="video/mp4">
             </video>
             <div class="featured-vision-meta">
               <h3><a href="/publications#longitudinal-av-uncertainty">Longitudinal Effects of Visualizing Uncertainty of Situation Detection and Prediction of Automated Vehicles on User Perceptions</a></h3>
-              <p>Pascal Jansen, Mark Colley, Max Rädler, Jonas Schwedler, and Enrico Rukzio. 2025. Transportation Research Part F: Traffic Psychology and Behaviour. Elsevier. <a href="https://doi.org/10.1016/j.trf.2025.05.013" target="_blank" rel="noopener">https://doi.org/10.1016/j.trf.2025.05.013</a></p>
+              <p>Transportation Research Part F, 2025&nbsp;&middot; <a href="https://doi.org/10.1016/j.trf.2025.05.013" target="_blank" rel="noopener">Paper</a></p>
             </div>
           </article>
           <article class="featured-vision-card">
-            <p class="principle-label"><strong>Toward the interface as mediator</strong> A mediating interface changes what the person perceives of the AI and its surroundings. MIRAGE realizes this idea for the view through the windshield. It adds, removes, and modifies objects in real time in real vehicles, built on models for object segmentation, depth estimation, and inpainting.</p>
+            <p class="principle-label"><strong>Toward the interface as mediator</strong> MIRAGE adds, removes, and modifies objects in the view through the windshield, in real time in real vehicles, built on computer vision and generative AI. The same pipeline could mediate what people perceive of robots.</p>
             <video class="media-lqip" style="--lqip: url('../assets/mirage-thumbnail-169.png')" controls playsinline preload="none" poster="./assets/mirage-thumbnail-169.png" width="1920" height="1080" data-start="5" aria-label="MIRAGE: Enabling Real-Time Automotive Mediated Reality">
               <source src="./data/videos/mirage.mp4" type="video/mp4">
             </video>
             <div class="featured-vision-meta">
               <h3><a href="/publications#mirage">MIRAGE: Enabling Real-Time Automotive Mediated Reality</a></h3>
-              <p>Pascal Jansen, Julian Britten, Mark Colley, Markus Sasalovici, and Enrico Rukzio. 2026. In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI &rsquo;26). Association for Computing Machinery. <a href="https://doi.org/10.1145/3772318.3791195" target="_blank" rel="noopener">https://doi.org/10.1145/3772318.3791195</a></p>
+              <p>CHI &rsquo;26&nbsp;&middot; <a href="https://doi.org/10.1145/3772318.3791195" target="_blank" rel="noopener">Paper</a></p>
             </div>
           </article>
         </div>
-      </section>
-
-      <section class="vision-copy research-funding" aria-labelledby="research-funding-title">
-        <h2 id="research-funding-title">Funding</h2>
-        <p>The German Research Foundation (DFG) funds the research grant <a href="https://gepris.dfg.de/project/586033295" target="_blank" rel="noopener"><em>Computational Optimization of In-Vehicle User Interface Design for Calibrated Trust and Maximized Usability and Safety</em></a> with EUR 388,213. The principal investigator is <a href="https://www.uni-ulm.de/in/mi/institut/personal/er/" target="_blank" rel="noopener">Prof. Dr. Enrico Rukzio</a>. I contributed substantially to the conception and writing of the proposal. The project extends my doctoral research.</p>
-        <p>I co-led and implemented work in SituWare, a project on driver situation awareness in highly automated driving funded by the German Federal Ministry for Economic Affairs and Energy (BMWi).</p>
       </section>
 
     </main>
