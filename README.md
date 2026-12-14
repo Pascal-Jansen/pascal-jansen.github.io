@@ -4,6 +4,6 @@ I am a **Research Associate in Human-Computer Interaction (HCI)** at the Institu
 
 My research lies at the intersection of human-computer interaction and **embodied AI**, such as automated vehicles and service robots.
 
-My goal is embodied AI that people can accept and use safely. To get there, I develop and study interfaces that mediate what people perceive of the AI, so that AI behavior is appropriate to human experience and vice versa. I call this **calibrated human-AI interaction**.
+Whether society benefits from embodied AI depends on how people experience it. My research advances interfaces that mediate what people perceive of the AI, toward **calibrated human-AI interaction**.
 
 To learn more about my work, please visit my [website](https://pascal-jansen.github.io/ "website").
