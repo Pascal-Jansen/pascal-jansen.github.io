@@ -208,7 +208,10 @@ function prepareVideoAtTime(video, preferredTime, onReady) {
     }
   };
 
-  if (video.readyState >= 2) {
+  // Metadata is enough to seek. A primed preview (primePublicationVideoPreviews)
+  // already has it, so only the start frames still need fetching.
+  if (video.readyState >= 1) {
+    video.preload = "auto";
     seekToPreparedFrame();
     return;
   }
@@ -222,6 +225,9 @@ function prepareVideoAtTime(video, preferredTime, onReady) {
   video._pendingStartMetadataHandler = handleMetadata;
   video.addEventListener("loadedmetadata", handleMetadata, { once: true });
   video.preload = "auto";
+
+  // A priming fetch may already be under way; restarting it only adds delay.
+  if (video.networkState === HTMLMediaElement.NETWORK_LOADING) return;
 
   try {
     video.load();
@@ -273,6 +279,63 @@ function initializePublicationVideoPreviews() {
       video.style.opacity = "0";
     });
   });
+}
+
+// On devices that hover, fetch each preview's header and first frames once its
+// entry nears the viewport, so hovering starts playback at once. Waits for the
+// page to finish loading, skips touch screens and Data Saver, and leaves
+// filtered-out (hidden) entries alone.
+function primePublicationVideoPreviews() {
+  if (
+    !window.matchMedia ||
+    !window.matchMedia("(hover: hover) and (pointer: fine)").matches ||
+    !("IntersectionObserver" in window) ||
+    (navigator.connection && navigator.connection.saveData)
+  ) {
+    return;
+  }
+
+  const videos = Array.from(
+    document.querySelectorAll(".publication-entry .pub-video"),
+  );
+  if (!videos.length) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(({ isIntersecting, target }) => {
+        if (!isIntersecting) return;
+        observer.unobserve(target);
+        const video = target.querySelector(".pub-video");
+        if (!video || video.readyState > 0 || video.preload !== "none") return;
+        video.preload = "metadata";
+        try {
+          video.load();
+        } catch (error) {
+          // Ignore load errors for preview videos.
+        }
+      });
+    },
+    { rootMargin: "300px 0px" },
+  );
+
+  const start = () => {
+    videos.forEach((video) => {
+      observer.observe(video.closest(".publication-entry"));
+    });
+  };
+  const whenIdle = (callback) => {
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(callback, { timeout: 1500 });
+    } else {
+      window.setTimeout(callback, 200);
+    }
+  };
+
+  if (document.readyState === "complete") {
+    whenIdle(start);
+  } else {
+    window.addEventListener("load", () => whenIdle(start), { once: true });
+  }
 }
 
 function initializeLqipImages() {
@@ -550,6 +613,7 @@ function scrollHashTargetIntoView() {
 
 initializePublicationAbstractButtons();
 initializePublicationVideoPreviews();
+primePublicationVideoPreviews();
 initializeLqipImages();
 // Local double-click preview. GitHub Pages resolves /research to research.html,
 // but a file:// page has no server to do that, so internal links are rewritten
