@@ -11,7 +11,7 @@
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=20261209">
     <script>document.documentElement.classList.add("lqip-enabled");for (const type of ["pageswap", "pagereveal"]) addEventListener(type, (event) => event.viewTransition?.ready.catch(() => {}));</script>
     <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/site.css?v=20261209c">
+    <link rel="stylesheet" href="assets/site.css?v=20261221">
     <script type="speculationrules">
       {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
@@ -49,14 +49,90 @@
             </p>
             <ul class="publication-filter" aria-label="Filter publications by category">
               <li><button type="button" data-tag="all" title="Show every publication." aria-pressed="true" class="is-active">Show all</button></li>
-              <li><button type="button" data-tag="xr" title="Augmented, virtual, and mediated reality interfaces." aria-pressed="false">Extended Reality</button></li>
-              <li><button type="button" data-tag="ai" title="Interfaces to AI systems, automated vehicles, and robots, including how these systems explain themselves and communicate with people." aria-pressed="false">Human-AI Interaction</button></li>
-              <li><button type="button" data-tag="access" title="Interfaces for people with vision impairments and studies across road user groups and cultures." aria-pressed="false">Accessibility &amp; Inclusion</button></li>
-              <li><button type="button" data-tag="comp" title="Human-in-the-loop multi-objective Bayesian optimization that designs interfaces from user feedback." aria-pressed="false">Computational Design</button></li>
-              <li><button type="button" data-tag="sim" title="Novel simulators and simulation of user behavior for evaluating interfaces at scale." aria-pressed="false">Simulators &amp; Simulation</button></li>
+              <li class="publication-filter-areas">
+                <ul>
+                  <li><button type="button" data-tag="xr" title="Augmented, virtual, and mediated reality interfaces." aria-pressed="false">Extended Reality</button></li>
+                  <li><button type="button" data-tag="ai" title="Interfaces to AI systems, automated vehicles, and robots, including how these systems explain themselves and communicate with people." aria-pressed="false">Human-AI Interaction</button></li>
+                  <li><button type="button" data-tag="access" title="Interfaces for people with vision impairments and studies across road user groups and cultures." aria-pressed="false">Accessibility &amp; Inclusion</button></li>
+                  <li><button type="button" data-tag="comp" title="Human-in-the-loop multi-objective Bayesian optimization that designs interfaces from user feedback." aria-pressed="false">Computational Design</button></li>
+                  <li><button type="button" data-tag="sim" title="Novel simulators and simulation of user behavior for evaluating interfaces at scale." aria-pressed="false">Simulators &amp; Simulation</button></li>
+                </ul>
+              </li>
             </ul>
           </div>
-          <div class="row publication-entry" data-tags="ai access comp av hac" id="ehmi-bo-japan-germany">
+          <div class="row publication-entry" data-tags="ai hri" id="robovis">
+                              <div class="col-md-5 text-center" style="visibility: visible;">
+                                  <div class="pub-media media-lqip" style="--lqip: url('../images/robovis-lqip.webp')">
+                                      <picture>
+                                          <source srcset="./images/robovis.avif" type="image/avif" />
+                                          <source srcset="./images/robovis.webp" type="image/webp" />
+                                          <img src="./images/robovis.webp" width="1234" height="694" alt="RoboVis preview" loading="lazy" decoding="async" data-lqip />
+                                      </picture>
+                                      <video class="pub-video" muted playsinline preload="none" data-start="94">
+                                          <source src="./data/videos/previews/robovis.preview.mp4" type="video/mp4">
+                                      </video>
+                                  </div>
+                              </div>
+
+                              <div class="col-md-7" style="visibility: visible;">
+                                  <h2>RoboVis: Visualization Concepts for Analyzing Public Human-Robot Interaction</h2>
+
+                                  <p>
+                                      <u><a href="/" style="text-decoration: none; margin-right: 0px;">Pascal Jansen</a></u>, Richard Reiber, Alexander H&auml;usele, Linda Miller, Johannes Kraus, Enrico Rukzio, and Mark Colley
+                                  </p>
+
+                                  <p class="publication-venue">Conditionally accepted at CHI&rsquo;27</p>
+
+                                  <div class="row" style="padding: 0; padding-left: 5px; margin-bottom: 10px;">
+                                          <!-- Abstract Button -->
+                                          <button onclick="toggleAbstract(this, 'abstract-27')" class="abstract-btn">Abstract</button> |
+                                          <a target="_blank" href="./data/videos/robovis.mp4" class="video" rel="noopener">Video</a>
+                                  </div>
+
+                              </div>
+
+                                  <p id="abstract-27" style="display: none; padding-top: 5px;">
+                                      Designing robot behavior for public spaces requires analyzing robot-pedestrian encounters, yet such data is often scattered across camera recordings, complicating analysis. 3D reconstruction tools could aggregate this data, but they focus on people, while robot visualization tools show a single robot from its own perspective. A public encounter involves one robot among many pedestrians. We present RoboVis, a visual analytics tool that reconstructs field recordings as a 3D scene and overlays six visualization concepts. The concepts address information needs on awareness, proxemics, and adaptation, derived from expert interviews (N=6) and field-study literature, and mark each visual element as measured, inferred, or hypothetical. A walkthrough of three analysis tasks demonstrates the tool's benefits and limitations. In a preliminary, first-use, hands-on review (N=6), reviewers identified the robot's modeled sensor reach as information beyond the video and questioned how inferred visual elements were derived. We derive design implications for visualizing public human-robot interaction.
+                                  </p>
+                          </div>
+
+                          <div class="row publication-entry" data-tags="ai access comp av trust" id="age-groups-bo">
+                              <div class="col-md-5 text-center" style="visibility: visible;">
+                                  <div class="pub-media media-lqip" style="--lqip: url('../images/age-groups-bo-lqip.webp')">
+                                      <picture>
+                                          <source srcset="./images/age-groups-bo.avif" type="image/avif" />
+                                          <source srcset="./images/age-groups-bo.webp" type="image/webp" />
+                                          <img src="./images/age-groups-bo.webp" width="1920" height="1080" alt="Age groups in human-in-the-loop optimization preview" loading="lazy" decoding="async" data-lqip />
+                                      </picture>
+                                      <video class="pub-video" muted playsinline preload="none" data-start="98">
+                                          <source src="./data/videos/previews/age-groups-bo.preview.mp4" type="video/mp4">
+                                      </video>
+                                  </div>
+                              </div>
+
+                              <div class="col-md-7" style="visibility: visible;">
+                                  <h2>Optimized for Me, but Is It Mine? Exploring Differences Between Age Groups in Human-in-the-Loop Optimization of Automated Vehicle Passenger Interfaces</h2>
+
+                                  <p>
+                                      <u><a href="/" style="text-decoration: none; margin-right: 0px;">Pascal Jansen</a></u>, Sabrina Fesseler, Mark Colley, and Enrico Rukzio
+                                  </p>
+
+                                  <p class="publication-venue">Conditionally accepted at CHI&rsquo;27</p>
+
+                                  <div class="row" style="padding: 0; padding-left: 5px; margin-bottom: 10px;">
+                                          <!-- Abstract Button -->
+                                          <button onclick="toggleAbstract(this, 'abstract-26')" class="abstract-btn">Abstract</button> |
+                                          <a target="_blank" href="./data/videos/age-groups-bo.mp4" class="video" rel="noopener">Video</a>
+                                  </div>
+
+                              </div>
+
+                                  <p id="abstract-26" style="display: none; padding-top: 5px;">
+                                      Automated vehicles (AVs) can support independent mobility across ages, yet one-size-fits-all passenger interfaces underserve heterogeneous users. Human-in-the-loop multi-objective Bayesian optimization (HITL-MOBO) can personalize AV UIs from user feedback, but how users experience this process, and how age groups differ, is unclear. A VR study (N=40) compared manual adjustment against a HITL-MOBO implementation without direct control, explanations, or undo. Participants rated usability, trust, and cognitive load, which were also the optimization objectives. Of 39 participants, 37 rated the final HITL-MOBO interface more usable and less demanding. This implementation lowered perceived agency, process satisfaction, and process understanding. In an exploratory comparison of two sampled age groups (18–35, 53–70) that also differed in digital familiarity, the older group showed the larger final-design cognitive load reduction, reported lower ownership, and rated its manual design as the better fit. User-reported design outcomes and process acceptance diverged. We discuss explanations and reversible changes to preserve agency.
+                                  </p>
+                          </div>
+
+                          <div class="row publication-entry" data-tags="ai access comp av hac" id="ehmi-bo-japan-germany">
                               <div class="col-md-5 text-center" style="visibility: visible;">
                                   <div class="pub-media media-lqip" style="--lqip: url('../images/BO-comparison-JP-DE-lqip.webp')">
                                       <picture>

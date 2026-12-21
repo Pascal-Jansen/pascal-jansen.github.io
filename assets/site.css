@@ -2360,9 +2360,11 @@ body.loop-engaged .principle-anim * {
   color: var(--accent);
 }
 
+/* "Show all" keeps its own column; the area buttons wrap beside it, so every
+   further row starts under the first area button. */
 .old-publications .publication-filter {
   display: flex;
-  flex-wrap: wrap;
+  align-items: flex-start;
   gap: 8px;
   margin: 0.2rem 0 0;
   padding: 0;
@@ -2372,6 +2374,20 @@ body.loop-engaged .principle-anim * {
 .old-publications .publication-filter li {
   display: flex;
   margin: 0;
+}
+
+.old-publications .publication-filter-areas {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.old-publications .publication-filter-areas ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .old-publications .publication-filter button {
